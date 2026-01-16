@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce948a7d6492a20449c7a55bfd2fe2ed, type: 3}
+  m_Name: New Card Sprite Database
+  m_EditorClassIdentifier: Assembly-CSharp::CardSpriteDatabase
+  entries:
+  - colour: 0
+    value: 0
+    sprite: {fileID: 5826479529469629657, guid: 00dda0ce01476d74384852a929a1b2eb, type: 3}
+  - colour: 0
+    value: 1
+    sprite: {fileID: -7133230849722980620, guid: 5f3d2e71b76dd0c4d80f8dc2de452671, type: 3}
+  - colour: 0
+    value: 2
+    sprite: {fileID: -5643823122917221161, guid: 6eac8f1754990c2468bfedf1204ac00f, type: 3}
+  - colour: 0
+    value: 3
+    sprite: {fileID: -762006884320212971, guid: a305e88382037094991fd316128eba8b, type: 3}
+  - colour: 0
+    value: 4
+    sprite: {fileID: -3251233695883967156, guid: 1f7fbed44ce71624b857f3c4beb44209, type: 3}
+  - colour: 0
+    value: 5
+    sprite: {fileID: -5776253253771959580, guid: 4c95bed3025cfa048931ed061a5b5205, type: 3}
+  - colour: 0
+    value: 6
+    sprite: {fileID: 8122958132117102214, guid: 4a7265af68e61024795862742559a8c8, type: 3}
+  - colour: 0
+    value: 7
+    sprite: {fileID: -1393422085143340045, guid: 3777ad32696826f45b935ceb90c9d65e, type: 3}
+  - colour: 0
+    value: 8
+    sprite: {fileID: 9021421324605509006, guid: c0ff1b7bd2dcc9544a69a676fcbb919b, type: 3}
+  - colour: 0
+    value: 9
+    sprite: {fileID: -1212740571489075162, guid: 199eb3814370edf45a95a165c8806418, type: 3}
+  - colour: 0
+    value: 10
+    sprite: {fileID: -12096895013640784, guid: b643d7ee6e6eb8e4aa81f89c14a7f9a0, type: 3}
+  - colour: 0
+    value: 11
+    sprite: {fileID: -3915004787114093982, guid: 5e27466f156728d44abf5d622c96bf63, type: 3}
+  - colour: 0
+    value: 12
+    sprite: {fileID: 43683771188084388, guid: 88d2ecb29b163bf4f824f0d919140c0b, type: 3}
+  - colour: 1
+    value: 0
+    sprite: {fileID: 8650002359971822259, guid: 3e2682af8fcb7204ea31cebf44fa68d5, type: 3}
+  - colour: 1
+    value: 1
+    sprite: {fileID: -8322955404446727946, guid: e4c6ff3d7494d2d4a8c744630fd06e78, type: 3}
+  - colour: 1
+    value: 2
+    sprite: {fileID: 9016681206919788876, guid: b4e5e43458fc1624ea08f3dde9f7d377, type: 3}
+  - colour: 1
+    value: 3
+    sprite: {fileID: 3736252000876844630, guid: 6bdd79421f2b3b84ab2e7dceaf91643a, type: 3}
+  - colour: 1
+    value: 4
+    sprite: {fileID: 2519233111475243274, guid: 4ee5351f5d0cc864a86acdad1f4d1652, type: 3}
+  - colour: 1
+    value: 5
+    sprite: {fileID: -9163072150723466917, guid: 36ade7c5adfc95c4bb456b2d68cfefb7, type: 3}
+  - colour: 1
+    value: 6
+    sprite: {fileID: 104898625019584574, guid: dbba1117b0edd6d479172a372a184e91, type: 3}
+  - colour: 1
+    value: 7
+    sprite: {fileID: -8320716351026890780, guid: 789ddf36b0eea754587baa480a9e7ba5, type: 3}
+  - colour: 1
+    value: 8
+    sprite: {fileID: 6644805561672194581, guid: 7a0aeaa5494a9e440a521b593a41a38a, type: 3}
+  - colour: 1
+    value: 9
+    sprite: {fileID: -3975716315457508404, guid: 8ff3dd692232fb14cbad733e72699d7f, type: 3}
+  - colour: 1
+    value: 10
+    sprite: {fileID: 5550815746633401197, guid: d4764d7a645ce2647a10126f3f83af60, type: 3}
+  - colour: 1
+    value: 11
+    sprite: {fileID: -6730907326302063160, guid: 569eee0479bea794aba60d6bbc1c297a, type: 3}
+  - colour: 1
+    value: 12
+    sprite: {fileID: 8342082678549914487, guid: 4f73118b123db3f4998fc3f1df14db97, type: 3}
+  - colour: 2
+    value: 0
+    sprite: {fileID: 7872347396882283873, guid: 6832ffc4999a85749bc702a8ea9c190a, type: 3}
+  - colour: 2
+    value: 1
+    sprite: {fileID: -6372688373543120714, guid: b2acd0adcbdfc5d4496091070913ce4b, type: 3}
+  - colour: 2
+    value: 2
+    sprite: {fileID: 7726081713596322015, guid: 49005caffd09abf4bb86fe078e39ea72, type: 3}
+  - colour: 2
+    value: 3
+    sprite: {fileID: -5675081522602530724, guid: 58dbf57cfaea39345864f534d24503b2, type: 3}
+  - colour: 2
+    value: 4
+    sprite: {fileID: 795870013291962251, guid: bc1e988fa3af03d4cbd9f2f9a4c9f2b6, type: 3}
+  - colour: 2
+    value: 5
+    sprite: {fileID: -146613895783772017, guid: 4217661d878281c45acec2c0f3d61b24, type: 3}
+  - colour: 2
+    value: 6
+    sprite: {fileID: 8035884364135175769, guid: eba5987d0d931eb4f87121da3536ce30, type: 3}
+  - colour: 2
+    value: 7
+    sprite: {fileID: -4519213740472891331, guid: 5d1c57aa1b9a9134fa0422068a5d5ed9, type: 3}
+  - colour: 2
+    value: 8
+    sprite: {fileID: 6088003555275157276, guid: 5adf84dce85d5244b9367373b8b2bbd0, type: 3}
+  - colour: 2
+    value: 9
+    sprite: {fileID: 7645303960037666721, guid: ffb08d7ca3e17464985d3b4784132c30, type: 3}
+  - colour: 2
+    value: 10
+    sprite: {fileID: -8815972468469280192, guid: e53924beb06193e4cbda6af4d387b2ea, type: 3}
+  - colour: 2
+    value: 11
+    sprite: {fileID: -3594022598704949431, guid: da0008916d490dc45b29e94e8c6fb602, type: 3}
+  - colour: 2
+    value: 12
+    sprite: {fileID: 4735458114904432447, guid: 828f96226a8335b4bb264c9991ecad84, type: 3}
+  - colour: 3
+    value: 0
+    sprite: {fileID: 720162213514287869, guid: c03dab463bc91e44c801e8583efc4520, type: 3}
+  - colour: 3
+    value: 1
+    sprite: {fileID: 4282719190448657619, guid: 163550ddbe30f924194f74310af63cd9, type: 3}
+  - colour: 3
+    value: 2
+    sprite: {fileID: 2379000817820330958, guid: bd3f02d94c24ae44fba4e532b0fee1ff, type: 3}
+  - colour: 3
+    value: 3
+    sprite: {fileID: -2718233699871885872, guid: 5059c6d687cbd0b4e9fd701331c0cecf, type: 3}
+  - colour: 3
+    value: 4
+    sprite: {fileID: -72302000260057770, guid: 6451f8a9fa149c14287a3ae172106889, type: 3}
+  - colour: 3
+    value: 5
+    sprite: {fileID: 6896414498593361116, guid: 3a6250bf8278bd043a2636741e44250a, type: 3}
+  - colour: 3
+    value: 6
+    sprite: {fileID: -6086157598440897834, guid: e47cc7c1c3de8804da68b32f526a0e78, type: 3}
+  - colour: 3
+    value: 7
+    sprite: {fileID: 8470361834287818533, guid: 135acc08812be1441ae4f831a6c4511c, type: 3}
+  - colour: 3
+    value: 8
+    sprite: {fileID: 4586550030028859624, guid: 7b7b0805c02d507478789c2983bc7a4d, type: 3}
+  - colour: 3
+    value: 9
+    sprite: {fileID: -7536706581174948438, guid: 02be0e5714064bd4badffc5464b8f719, type: 3}
+  - colour: 3
+    value: 10
+    sprite: {fileID: -8047288770390924280, guid: b2159aa69466c244aabe92ba8ce5108e, type: 3}
+  - colour: 3
+    value: 11
+    sprite: {fileID: -7892553441516227321, guid: f794eb57ec90d4042a1516d2afe6ee69, type: 3}
+  - colour: 3
+    value: 12
+    sprite: {fileID: 9203032622756727083, guid: f4d9a7b64760ee84b93fd251c9682dc9, type: 3}
+  - colour: 4
+    value: 13
+    sprite: {fileID: -3508024500240945132, guid: 4e4d04d738904a04aae8612ed58d3ff7, type: 3}
+  - colour: 4
+    value: 14
+    sprite: {fileID: 1233973240107745286, guid: 69bae0d4210ed90429ac432c881d063e, type: 3}
+  - colour: 0
+    value: 13
+    sprite: {fileID: -6053513591347700160, guid: d8f5cd63b36f85b4eae2b698007d191a, type: 3}
+  - colour: 1
+    value: 13
+    sprite: {fileID: -8369426258305829958, guid: 38f247466a7a2f442beb6db005f90321, type: 3}
+  - colour: 2
+    value: 13
+    sprite: {fileID: -554203930356775945, guid: 56e67627cca10cd49b1df2d2a57187ff, type: 3}
+  - colour: 3
+    value: 13
+    sprite: {fileID: -1393585416686931652, guid: 248011054216c6546b578afff5f32786, type: 3}
+  - colour: 0
+    value: 14
+    sprite: {fileID: 8750750028054417587, guid: f3aa45b1eca26f6479f457d0ae0ccd14, type: 3}
+  - colour: 1
+    value: 14
+    sprite: {fileID: 2891239167871308957, guid: fa77723dcbc37a54781a55acf27db23f, type: 3}
+  - colour: 2
+    value: 14
+    sprite: {fileID: 7616537675137340093, guid: 0a7cc1ed73ea6084db7014ab217da0b0, type: 3}
+  - colour: 3
+    value: 14
+    sprite: {fileID: 6223347272740282603, guid: 9985870d5277b214fa34113298258fd6, type: 3}
